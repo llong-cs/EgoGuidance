@@ -183,7 +183,7 @@ and LIBERO-Plus for releasing their data and tools.
 ```bibtex
 @article{long2026egoguidance,
   title   = {Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos},
-  author  = {Long, Lin and Ma, Tianren and Chu, Zhong and Wu, Di and Cao, Maosong and Ye, Qixiang and Zhao, Junbo and Zhang, Shanghang},
+  author  = {Long, Lin and Ma, Tianren and Chu, Zhong and Wu, Di and Cao, Maosong and Zhao, Junbo and Zhang, Shanghang},
   journal = {arXiv preprint},
   year    = {2026}
 }
